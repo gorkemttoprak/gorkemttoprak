@@ -3,7 +3,7 @@
 **Mechatronics Engineering Junior @ Erciyes University**  
 Control Systems • Aerospace Stabilization • Embedded Software • Automated Simulation Pipelines
 
-I focus on modeling, simulation, and fault-tolerant control systems for defense and aerospace platforms—building reproducible engineering workflows using MATLAB/Simulink, Simscape Multibody, PowerShell headless automation, Python, C/C++, and SolidWorks.
+I focus on modeling, simulation, and fault-tolerant control systems for defense and aerospace platforms—building reproducible engineering workflows using MATLAB/Simulink, Simscape Multibody, Python, C/C++, and SolidWorks.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kgorkemtoprak-0A66C2?style=flat-square&labelColor=555555)](https://www.linkedin.com/in/kgorkemtoprak/) [![Email](https://img.shields.io/badge/Email-ggttoprak%40gmail.com-1D426E?style=flat-square&logo=gmail&logoColor=white&labelColor=555555)](mailto:ggttoprak@gmail.com)
 
@@ -21,7 +21,6 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 ![MATLAB](https://img.shields.io/badge/MATLAB_R2025b-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 ![Simulink](https://img.shields.io/badge/Simulink_%26_Simscape-005A9C?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-DA291C?style=flat-square)
 ![CATIA](https://img.shields.io/badge/CATIA_%26_NX_12-1E3A8A?style=flat-square)
@@ -29,7 +28,7 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 ![Git](https://img.shields.io/badge/Git_%26_Actions-181717?style=flat-square&logo=github&logoColor=white)
 
 * **Control & Modeling:** MATLAB (R2025b), Simulink, Simscape Multibody, Fuzzy Logic, PID & Control Allocation
-* **Embedded & Automation:** C/C++, Python, PowerShell (`matlab -batch`), Arduino / ESP32, Java/JavaFX, Logisim, Tera Term
+* **Embedded & Automation:** C/C++, Python, Arduino / ESP32, Java/JavaFX, Logisim, Tera Term
 * **CAD / CAE / EDA:** SolidWorks (Simulation), CATIA, Siemens NX 12.0, AutoCAD, Proteus (ISIS & ARES)
 
 ---
