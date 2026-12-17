@@ -41,7 +41,7 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 * **RODERU Electric Vehicle Team** *(Software Unit — Shell Eco-marathon & TEKNOFEST)*  
   Contributed to BMS, PDU, onboard charging unit, motor driver optimization, and energy-minimizing driving algorithms.
 * **Student Leadership @ Erciyes University**  
-  Former President of **IEEE Power & Energy Society (PES) Committee** (led 15-member cohort & Afşin-Elbistan B technical trip) • Administrative Board Member, **IEEE Student Branch** • Head of Sponsorship, **Mechatronics & Robotics Club**.
+  Former President of **IEEE Power & Energy Society (PES) Committee** • Administrative Board Member, **IEEE Student Branch** • Head of Sponsorship, **Mechatronics & Robotics Club**.
 
 ---
 
