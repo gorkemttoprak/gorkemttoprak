@@ -11,8 +11,7 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 
 ### 🚀 Featured Engineering Projects
 
-* **[active-2axis-gimbal-control-mil810h](https://github.com/gorkemttoprak/active-2axis-gimbal-control-mil810h)** `v1.0.0`  
-  Two-axis (Pitch & Roll) active electro-optical gimbal stabilization under MIL-STD-810H vibration/disturbance profiles. Features a 49-rule Mamdani Fuzzy-PID hybrid controller, wire-rope isolation, IMU/delay/anti-windup modeling, and SolidWorks CAD/FEA integration—achieving **>64% RMS error reduction** over fixed PID, backed by automated GitHub Actions CI checks. *(Connected to TÜBİTAK 2209-A graduation research targeting <60 µrad LOS error.)*
+<a href="https://github.com/gorkemttoprak/active-2axis-gimbal-control-mil810h"><img src="./assets/pin-gimbal.svg" width="460" alt="active-2axis-gimbal-control-mil810h" /></a>
 
 ---
 
