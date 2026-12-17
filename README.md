@@ -26,9 +26,10 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 ![Proteus](https://img.shields.io/badge/Proteus_ISIS_%2F_ARES-0F766E?style=flat-square)
 ![Git](https://img.shields.io/badge/Git_%26_Actions-181717?style=flat-square&logo=github&logoColor=white)
 
-* **Control & Modeling:** MATLAB (R2025b), Simulink, Simscape Multibody, Fuzzy Logic, PID & Control Allocation
-* **Embedded & Automation:** C/C++, Python, Arduino / ESP32, Logisim, Tera Term
-* **CAD / CAE / EDA:** SolidWorks (Simulation), CATIA, Siemens NX 12.0, AutoCAD, Proteus (ISIS & ARES)
+- **Control & Modeling:** MATLAB (R2025b), Simulink, Simscape Multibody, Fuzzy Logic, PID & Control Allocation
+- **Embedded & Electronics:** C/C++, Python, Arduino, ESP32, PCB Fault Analysis, SMD/THT Soldering, Logisim, Tera Term
+- **Communication Protocols:** CAN Bus, UART, SPI, I2C
+- **CAD / CAE / EDA:** SolidWorks (Simulation), CATIA, Siemens NX 12.0, AutoCAD, Proteus (ISIS & ARES)
 
 ---
 
@@ -47,6 +48,8 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 
 ### 📜 Certifications & Programs
 
-* **TEI Aviation Engines School** — Achievement & Participation Certificates (2026)
-* **TUSAŞ LIFT UP Conference** — Participation Certificate (2026)
-* **BTK Akademi** — MATLAB v24 • Proteus (ISIS & ARES) (2026)
+- **TEI Aviation Engines School** (TEI-TUSAŞ Motor Sanayii) — Achievement & Participation Certificates (2026)
+- **TUSAŞ LIFT UP Conference** — Participation Certificate (2026)
+- **Defense Industry Academy** (Savunma Sanayii Akademi) — Career & Competency Meetings 3
+- **BTK Akademi** — Python Programming Language • MATLAB v24 (2026) • Proteus (ISIS & ARES) (2026) • Project-Based Arduino Programming
+- **Automotive Manufacturers Association** (Otomotiv Sanayii Derneği) — Automotive Summer Camp
