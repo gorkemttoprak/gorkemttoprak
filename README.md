@@ -12,20 +12,6 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 * **[active-2axis-gimbal-control-mil810h](https://github.com/gorkemttoprak/active-2axis-gimbal-control-mil810h)** `v1.0.0`  
   Two-axis (Pitch & Roll) active electro-optical gimbal stabilization under MIL-STD-810H vibration/disturbance profiles. Features a 49-rule Mamdani Fuzzy-PID hybrid controller, wire-rope isolation, IMU/delay/anti-windup modeling, and SolidWorks CAD/FEA integration—achieving **>64% RMS error reduction** over fixed PID, backed by automated GitHub Actions CI checks. *(Connected to TÜBİTAK 2209-A & MTU-1 graduation research targeting <60 µrad LOS error.)*
 
-* **`rotor-fault-allocator`** *(In Development)*  
-  Reconfigurable control allocation framework for Quadcopter and Hexacopter UAVs under single-rotor partial or complete motor loss. Compares nominal baseline mixing against rank-aware `pinv` allocation (yaw-relaxed recovery for quadcopters), orchestrated via headless `matlab -batch` and PowerShell automated fault auditing.
-
-* **eVTOL Flight Control Redundancy Architecture** *(TUSAŞ LIFT UP Submission — Team Trivion Dynamics)*  
-  System engineering design covering redundancy architecture and safety assessment for eVTOL flight control systems.
-
-* **Automated Press Feeding Line & Industrial Design**  
-  Mechatronics system design study featuring magnetic Cartesian gantry ROI analysis and pneumatic KUKA KR50 R2100 gripper design.
-
-* **Time-Sensitive Networking (TSN) Architecture Analysis**  
-  Deterministic industrial Ethernet evaluation for high-speed bottling and inspection lines.
-
-* **Smart Greenhouse System (`Akıllı Sera Sistemi`)**  
-  Embedded hardware and C++ firmware on Arduino Uno R3 integrating DHT11/LM35, FC-28 soil moisture, LDR, I2C LCD, relay-driven fan/pump actuation, and Tinkercad simulation.
 
 ---
 
