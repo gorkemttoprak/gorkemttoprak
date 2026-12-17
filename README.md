@@ -5,13 +5,14 @@ Control Systems • Aerospace Stabilization • Embedded Software • Automated 
 
 I focus on modeling, simulation, and fault-tolerant control systems for defense and aerospace platforms—building reproducible engineering workflows using MATLAB/Simulink, Simscape Multibody, PowerShell headless automation, Python, C/C++, and SolidWorks.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kgorkemtoprak-0A66C2?style=flat-square&labelColor=555555)](https://www.linkedin.com/in/kgorkemtoprak/) [![Email](https://img.shields.io/badge/Email-ggttoprak%40gmail.com-1D426E?style=flat-square&logo=gmail&logoColor=white&labelColor=555555)](mailto:ggttoprak@gmail.com)
+
 ---
 
 ### 🚀 Featured Engineering Projects
 
 * **[active-2axis-gimbal-control-mil810h](https://github.com/gorkemttoprak/active-2axis-gimbal-control-mil810h)** `v1.0.0`  
   Two-axis (Pitch & Roll) active electro-optical gimbal stabilization under MIL-STD-810H vibration/disturbance profiles. Features a 49-rule Mamdani Fuzzy-PID hybrid controller, wire-rope isolation, IMU/delay/anti-windup modeling, and SolidWorks CAD/FEA integration—achieving **>64% RMS error reduction** over fixed PID, backed by automated GitHub Actions CI checks. *(Connected to TÜBİTAK 2209-A & MTU-1 graduation research targeting <60 µrad LOS error.)*
-
 
 ---
 
