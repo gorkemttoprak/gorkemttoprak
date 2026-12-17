@@ -12,7 +12,7 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 ### 🚀 Featured Engineering Projects
 
 * **[active-2axis-gimbal-control-mil810h](https://github.com/gorkemttoprak/active-2axis-gimbal-control-mil810h)** `v1.0.0`  
-  Two-axis (Pitch & Roll) active electro-optical gimbal stabilization under MIL-STD-810H vibration/disturbance profiles. Features a 49-rule Mamdani Fuzzy-PID hybrid controller, wire-rope isolation, IMU/delay/anti-windup modeling, and SolidWorks CAD/FEA integration—achieving **>64% RMS error reduction** over fixed PID, backed by automated GitHub Actions CI checks. *(Connected to TÜBİTAK 2209-A & MTU-1 graduation research targeting <60 µrad LOS error.)*
+  Two-axis (Pitch & Roll) active electro-optical gimbal stabilization under MIL-STD-810H vibration/disturbance profiles. Features a 49-rule Mamdani Fuzzy-PID hybrid controller, wire-rope isolation, IMU/delay/anti-windup modeling, and SolidWorks CAD/FEA integration—achieving **>64% RMS error reduction** over fixed PID, backed by automated GitHub Actions CI checks. *(Connected to TÜBİTAK 2209-A graduation research targeting <60 µrad LOS error.)*
 
 ---
 
@@ -28,7 +28,7 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 ![Git](https://img.shields.io/badge/Git_%26_Actions-181717?style=flat-square&logo=github&logoColor=white)
 
 * **Control & Modeling:** MATLAB (R2025b), Simulink, Simscape Multibody, Fuzzy Logic, PID & Control Allocation
-* **Embedded & Automation:** C/C++, Python, Arduino / ESP32, Java/JavaFX, Logisim, Tera Term
+* **Embedded & Automation:** C/C++, Python, Arduino / ESP32, Logisim, Tera Term
 * **CAD / CAE / EDA:** SolidWorks (Simulation), CATIA, Siemens NX 12.0, AutoCAD, Proteus (ISIS & ARES)
 
 ---
@@ -51,7 +51,3 @@ I focus on modeling, simulation, and fault-tolerant control systems for defense 
 * **TEI Aviation Engines School** — Achievement & Participation Certificates (2026)
 * **TUSAŞ LIFT UP Conference** — Participation Certificate (2026)
 * **BTK Akademi** — MATLAB v24 • Proteus (ISIS & ARES) (2026)
-
----
-
-📍 Kayseri, Turkey • Open to Defense & Aerospace Control / Embedded Engineering opportunities
